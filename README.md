@@ -87,7 +87,7 @@ The experiments in the paper were run using:
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/rishabpendam/NLP_PROJECT_GROUP-28.git
+git clone https://github.com/nknick99/Multi-Issue-LLM-Negotiation
 ```
 
 ### 2. Create a virtual environment
